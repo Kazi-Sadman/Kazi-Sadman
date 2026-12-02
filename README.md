@@ -243,6 +243,10 @@ Presented at **IEEE BECITHCON 2026**; accepted for publication.
 
 Research focus: Molecular fingerprints, class imbalance, SMOTE, scaffold-aware evaluation, and model generalization.
 
+<p align="center">
+  <img src="asset/becithcon-2026-certificate.jpg" width="85%" alt="IEEE BECITHCON 2026 Certificate of Presentation"/>
+</p>
+
 ### 2. SMS Spam Detection
 
 **An Ensemble Machine Learning Approach for SMS Spam Detection: Comparative Evaluation and Cross-Dataset Validation**
@@ -264,13 +268,13 @@ Research focus: Ensemble machine learning, text classification, precision, false
 
 **An Explainable Language-Aware Cross-Lingual Framework for Bangla-English Fake News Detection Using Multilingual Transformers and Classical Machine Learning**
 
-My research interests include:
+My broader research interests span:
 
-- Bangla-English cross-lingual NLP
-- Multilingual transformer models
-- Classical machine learning baselines
-- Explainable AI (XAI)
-- Robust evaluation and cross-dataset generalization
+- **Artificial Intelligence:** Applied AI decision-support systems, Retrieval-Augmented Generation (RAG) architectures, neuro-symbolic and hybrid rule–statistical pipelines, trustworthy/explainable AI, and human-in-the-loop reasoning
+- **Machine Learning:** Class imbalance handling (SMOTE, cost-sensitive learning), tabular & structured feature representation (molecular fingerprints, domain descriptors), ensemble learning, out-of-distribution/scaffold generalization, and Explainable AI (XAI)
+- **Natural Language Processing:** Bangla–English cross-lingual and code-mixed text understanding, multilingual & Indic transformer fine-tuning, low-resource misinformation/fake news and spam detection, and retrieval-augmented generation (RAG) with hybrid dense–sparse search
+- **Computer Vision:** Visual feature extraction, scene & object understanding, multimodal vision–language representations, and domain-robust visual recognition
+- **Pattern Recognition:** Statistical & structural pattern classification, feature selection and dimensionality reduction, anomaly and noisy-label detection, and cross-dataset evaluation
 
 ---
 
