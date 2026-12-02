@@ -172,7 +172,7 @@ An AI-powered university information system combining hybrid retrieval with data
 
 <p align="center">
   <a href="https://houseprice-analytics-tcjb5avrfmh6bkkgexiju4.streamlit.app/">
-    <img src="assets/dashboard_overview.png" width="100%" alt="HousePrice AI dashboard preview"/>
+    <img src="assets/projects/dashboard_overview.png" width="100%" alt="HousePrice AI dashboard preview"/>
   </a>
 </p>
 
