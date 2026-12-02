@@ -166,36 +166,34 @@ An AI-powered university information system combining hybrid retrieval with data
 
 ---
 
-### 3. SMS Spam Classifier
+### 5. HousePrice-Analytics
 
-**Machine Learning-Based SMS Classification**
+**House Price Analysis & Prediction Dashboard (R + Streamlit)**
 
 <p align="center">
-  <a href="https://smsspamclassifier-2ozcpwt4scvdrtrnvdytug.streamlit.app/">
-    <img src="assets/projects/sms-spam-classifier.png" width="100%" alt="SMS Spam Classifier project demo preview"/>
+  <a href="https://houseprice-analytics-tcjb5avrfmh6bkkgexiju4.streamlit.app/">
+    <img src="assets/dashboard_overview.png" width="100%" alt="HousePrice AI dashboard preview"/>
   </a>
 </p>
 
-An interactive application that classifies SMS messages as spam or legitimate messages using machine learning and natural language processing.
+An end-to-end house price analysis and prediction project combining an R statistical/ML pipeline with an interactive Streamlit web dashboard.
 
 **Key Features**
 
-- Text preprocessing and TF-IDF feature extraction.
-- Comparison of machine learning and ensemble approaches.
-- Single-message prediction and batch CSV classification.
-- Model evaluation and cross-dataset validation.
+- **Interactive Streamlit Dashboard:** Multi-view interface (Dashboard, Data Analysis, Model Performance, Price Prediction, Dataset Explorer, About) with live property price estimation.
+- **Model Comparison & Evaluation:** Compares Linear Regression, Random Forest, and Gradient Boosting trained on `log(price)` using RMSE, MAE, and R² on an 80/20 split.
+- **R Data & Modeling Pipeline:** Automated data cleaning, min-max normalization, exploratory plots, 80/20 train-test split, linear/stepwise/log-price models, and metric exports (`r/house_price_prediction.R`).
+- **Auto-Retraining & Quick Launch:** Automatically retrains and refreshes model artifacts if missing or version-mismatched, with one-click launch scripts for Windows and macOS/Linux.
 
 **Tech Stack**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![TF-IDF](https://img.shields.io/badge/TF--IDF-NLP-0F766E?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**Links:** [🌐 Live Demo](https://smsspamclassifier-2ozcpwt4scvdrtrnvdytug.streamlit.app/) · [📂 GitHub Repository](https://github.com/Kazi-Sadman/sms_spam_classifier)
-
----
+## **Links:** [🌐 Live Demo](https://houseprice-analytics-tcjb5avrfmh6bkkgexiju4.streamlit.app/) · [📂 GitHub Repository](https://github.com/Kazi-Sadman/HousePrice-Analytics)
 
 ### 4. Hospital Appointment Booking System
 
