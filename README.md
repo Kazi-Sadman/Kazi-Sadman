@@ -244,7 +244,7 @@ Presented at **IEEE BECITHCON 2026**; accepted for publication.
 Research focus: Molecular fingerprints, class imbalance, SMOTE, scaffold-aware evaluation, and model generalization.
 
 <p align="center">
-  <img src="asset/becithcon-2026-certificate.jpg" width="85%" alt="IEEE BECITHCON 2026 Certificate of Presentation"/>
+  <img src="assets/certificates/becithcon-2026-certificate.png" width="85%" alt="IEEE BECITHCON 2026 Certificate of Presentation"/>
 </p>
 
 ### 2. SMS Spam Detection
